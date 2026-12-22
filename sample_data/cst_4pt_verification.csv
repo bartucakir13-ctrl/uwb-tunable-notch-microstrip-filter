@@ -1,0 +1,5 @@
+case_id,label,regime,f_target_GHz,L_notch,W_notch,Lc,W_dgs,C_var,pred_f_notch_GHz,pred_f_std_MHz,pred_S21_notch_dB,pred_max_S11_excl05_dB,pred_max_S11_hump_dB,de_solve_time_s,cst_f_notch_GHz,cst_S21_notch_dB,cst_S11_notch_dB,cst_max_S11_excl05_dB,cst_max_S11_hump_dB,err_vs_target_MHz,err_vs_pred_MHz,err_S21_dB
+1,InDist_5G_n79,In-Distribution,4.8,8.5723,0.1984,6.6,0.2456,0.1336,4.80007,12.9,-23.86,-6.61,-9.88,0.8,4.7996,-24.17,-0.86,-6.12,-9.16,0.4,0.47,0.31
+2,InDist_WiFi5,In-Distribution,5.5,7.6427,0.188,6.4629,0.15,0.1042,5.50018,13.11,-23.87,-5.03,-9.98,0.972,5.4968,-24.36,-0.63,-4.22,-8.71,3.2,3.38,0.49
+3,InDist_WiFi6E,In-Distribution,6.4,6.3412,0.1665,5.8201,0.15,0.1159,6.39995,13.0,-23.9,-4.94,-9.32,0.842,6.3928,-24.66,-0.57,-4.23,-9.45,7.2,7.15,0.76
+4,Extra_XBandEdge,Extrapolation,7.9,5.4108,0.15,5.7109,0.15,0.0664,7.89934,28.27,-25.08,-4.53,-8.07,1.136,7.9272,-24.79,-0.99,-4.68,-7.25,27.2,27.86,0.29
